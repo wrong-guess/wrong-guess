@@ -1,0 +1,7 @@
+{
+  "name": "wrong-guess",
+  "version": "1.0.3",
+  "description": "Shows what Claude guessed about you under its answer. Say \"2 is wrong\" and it redoes only the steps that change.",
+  "author": { "name": "Wrong Guess" },
+  "keywords": ["assumptions", "guesses", "correct", "plan"]
+}
