@@ -1,0 +1,14 @@
+{
+  "name": "wrong-guess",
+  "description": "Free Claude plugin that shows what Claude guessed about you and fixes the wrong ones.",
+  "owner": {
+    "name": "Wrong Guess"
+  },
+  "plugins": [
+    {
+      "name": "wrong-guess",
+      "source": "./",
+      "description": "Shows what Claude guessed about you under its answer. Say \"2 is wrong\" and it redoes only the steps that change."
+    }
+  ]
+}
